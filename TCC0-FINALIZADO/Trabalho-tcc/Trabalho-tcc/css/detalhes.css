@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #071629;
+    color: white;
+}
+
+header {
+    height: 75px;
+    padding: 0 8%;
+    background: #10243d;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #203b5c;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #ffc928;
+}
+
+.voltar {
+    color: #ffc928;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.container {
+    width: 100%;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    width: 100%;
+    max-width: 550px;
+    padding: 40px;
+    background: #10243d;
+    border: 1px solid #203b5c;
+    border-radius: 14px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.titulo {
+    margin-bottom: 35px;
+}
+
+.titulo span {
+    color: #ffc928;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.titulo h1 {
+    font-size: 27px;
+    margin: 15px 0 10px;
+}
+
+.titulo p {
+    color: #aab8c9;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.grupo {
+    margin-bottom: 23px;
+}
+
+.grupo label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.grupo select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #34506e;
+    border-radius: 8px;
+    background: #091a2d;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.grupo select:focus {
+    border-color: #ffc928;
+}
+
+.resumo {
+    padding: 20px;
+    margin: 30px 0;
+    background: #091a2d;
+    border: 1px solid #203b5c;
+    border-radius: 8px;
+}
+
+.resumo h3 {
+    color: #ffc928;
+    margin-bottom: 15px;
+}
+
+.resumo p {
+    color: #aab8c9;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.resumo strong {
+    color: white;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    background: #ffc928;
+    color: #071629;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #e9b51c;
+    transform: translateY(-2px);
+}
+
+#mensagem {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    header {
+        padding: 0 5%;
+    }
+
+    .card {
+        padding: 28px 20px;
+    }
+
+    .titulo h1 {
+        font-size: 23px;
+    }
+}

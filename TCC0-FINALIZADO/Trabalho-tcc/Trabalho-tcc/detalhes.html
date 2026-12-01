@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOTI CORTES | Detalhes</title>
+    <link rel="stylesheet" href="./css/detalhes.css">
+</head>
+<body>
+
+    <header>
+        <a href="home.html" class="logo">GOTI <span>CORTES</span></a>
+        <a href="home.html" class="voltar">Voltar ao início</a>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <div class="titulo">
+                <span>ETAPA 01</span>
+                <h1>Prepare seu atendimento</h1>
+                <p>Escolha os detalhes do seu próximo atendimento.</p>
+            </div>
+
+            <form id="detalhesForm">
+
+                <div class="grupo">
+                    <label for="filial">Escolha a filial</label>
+                    <select id="filial" required>
+                        <option value="">Selecione uma filial</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label for="servico">Escolha o serviço</label>
+                    <select id="servico" required>
+                        <option value="">Selecione um serviço</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label for="profissional">Escolha o profissional</label>
+                    <select id="profissional" required>
+                        <option value="">Selecione um profissional</option>
+                    </select>
+                </div>
+
+                <div class="resumo">
+                    <h3>Resumo da escolha</h3>
+                    <p>Serviço: <strong id="resumoServico">Não selecionado</strong></p>
+                    <p>Profissional: <strong id="resumoProfissional">Não selecionado</strong></p>
+                    <p>Valor: <strong id="resumoPreco">R$ 0,00</strong></p>
+                </div>
+
+                <button type="submit">CONTINUAR</button>
+                <p id="mensagem"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="./js/detalhes.js"></script>
+</body>
+</html>

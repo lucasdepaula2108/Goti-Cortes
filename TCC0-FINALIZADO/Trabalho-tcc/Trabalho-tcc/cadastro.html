@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOTI CORTES | Cadastro</title>
+    <link rel="stylesheet" href="css/cadastro.css">
+</head>
+<body>
+
+    <main class="container">
+        <section class="cadastro-card">
+
+            <div class="logo">
+                <h1>GOTI <span>CORTES</span></h1>
+                <p>SUA EXPERIÊNCIA COMEÇA AQUI</p>
+            </div>
+
+            <div class="form-header">
+                <h2>Crie sua conta</h2>
+                <p>Preencha os dados para começar.</p>
+            </div>
+
+            <form id="cadastroForm">
+                <div class="input-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome"
+                        placeholder="Digite seu nome" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email"
+                        placeholder="Digite seu e-mail" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha"
+                        placeholder="Crie uma senha" minlength="6" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="confirmarSenha">Confirmar senha</label>
+                    <input type="password" id="confirmarSenha"
+                        placeholder="Digite a senha novamente" required>
+                </div>
+
+                <button type="submit" id="btnCadastro">
+                    CRIAR CONTA
+                </button>
+
+                <p id="mensagem"></p>
+            </form>
+
+            <div class="register">
+                <p>Já possui uma conta?</p>
+                <a href="login.html">Voltar para o login</a>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="./js/supabase.js"></script>
+    <script src="./js/cadastro.js"></script>
+    
+</body>
+</html>

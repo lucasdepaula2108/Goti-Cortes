@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GOTI CORTES | Agendamento</title>
+    <link rel="stylesheet" href="css/agendamento.css">
+</head>
+<body>
+
+    <header>
+        <a href="home.html" class="logo">GOTI <span>CORTES</span></a>
+        <a href="detalhes.html" class="voltar">Voltar</a>
+    </header>
+
+    <main class="container">
+        <section class="card">
+
+            <div class="titulo">
+                <span>ETAPA 02</span>
+                <h1>Finalize seu agendamento</h1>
+                <p>Escolha o melhor dia e horário para você.</p>
+            </div>
+
+            <form id="agendamentoForm">
+
+                <div class="grupo">
+                    <label for="data">Escolha a data</label>
+                    <input type="date" id="data" required>
+                </div>
+
+                <div class="grupo">
+                    <label for="horario">Escolha o horário</label>
+                    <select id="horario" required>
+                        <option value="">Selecione um horário</option>
+                        <option value="08:00">08:00</option>
+                        <option value="09:00">09:00</option>
+                        <option value="10:00">10:00</option>
+                        <option value="11:00">11:00</option>
+                        <option value="13:00">13:00</option>
+                        <option value="14:00">14:00</option>
+                        <option value="15:00">15:00</option>
+                        <option value="16:00">16:00</option>
+                        <option value="17:00">17:00</option>
+                    </select>
+                </div>
+
+                <div class="grupo">
+                    <label for="pagamento">Forma de pagamento</label>
+                    <select id="pagamento" required>
+                        <option value="">Selecione uma forma de pagamento</option>
+                        <option value="Pix">Pix</option>
+                        <option value="Dinheiro">Dinheiro</option>
+                        <option value="Cartão de débito">Cartão de débito</option>
+                        <option value="Cartão de crédito">Cartão de crédito</option>
+                    </select>
+                </div>
+
+                <div class="resumo">
+                    <h3>Resumo do agendamento</h3>
+                    <p>Data: <strong id="resumoData">Não selecionada</strong></p>
+                    <p>Horário: <strong id="resumoHorario">Não selecionado</strong></p>
+                    <p>Pagamento: <strong id="resumoPagamento">Não selecionado</strong></p>
+                    <p>Valor: <strong id="resumoPreco">R$ 0,00</strong></p>
+                </div>
+
+                <button type="submit" id="btnAgendar">
+                    CONFIRMAR AGENDAMENTO
+                </button>
+
+                <p id="mensagem"></p>
+            </form>
+
+        </section>
+    </main>
+
+    <script src="./js/agendamento.js"></script>
+</body>
+</html>
